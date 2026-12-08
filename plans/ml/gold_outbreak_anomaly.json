@@ -1,0 +1,7 @@
+{
+  "job_type": "anomaly",
+  "source_table": "raw_daily_national_cases",
+  "metric_col": "daily_suspected_cases",
+  "sensitivity": "medium",
+  "target_table": "gold_outbreak_anomaly"
+}

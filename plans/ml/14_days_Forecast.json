@@ -1,0 +1,10 @@
+{
+  "job_type": "forecast",
+  "source_table": "raw_daily_national_cases",
+  "date_col": "date",
+  "metric_col": "daily_suspected_cases",
+  "horizon": 14,
+  "threshold": null,
+  "agg_mode": "auto",
+  "target_table": "14_days_Forecast"
+}

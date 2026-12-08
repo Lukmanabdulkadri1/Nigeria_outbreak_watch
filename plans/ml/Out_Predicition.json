@@ -1,0 +1,19 @@
+{
+  "job_type": "supervised",
+  "source_table": "raw_historical_outbreak_surveillance",
+  "score_table": "raw_live_state_surveillance",
+  "target_col": "outbreak_declared",
+  "feature_cols": [
+    "state_name",
+    "zone",
+    "weekly_rainfall_mm",
+    "flood_alert_level",
+    "safe_water_access_pct",
+    "sanitation_score",
+    "clinic_awd_cases_prev_wk",
+    "lab_positivity_pct"
+  ],
+  "task_type": "auto",
+  "test_size": 0.2,
+  "target_table": "Out_Predicition"
+}

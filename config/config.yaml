@@ -1,0 +1,57 @@
+database:
+  path: C:\Users\Deizo Aftt MAC\KiraProjects\Forest_Fire_Detection\Nigeria_Outbreak_Watch\Nigeria_Outbreak_Watch\data\etl_db\etl.db
+  sql_dialect: mysql
+  type: sqlite
+logging:
+  level: INFO
+notifications:
+  enabled: false
+pipeline:
+  gold:
+    enabled: true
+    models: {}
+    output:
+      enabled: true
+      format: csv
+      path: data/gold
+    tables:
+      gold_clinic_case_reports:
+        source_table_name: gold_clinic_case_reports
+        sql_file: sql/gold/gold_clinic_case_reports.sql
+        table_name: gold_clinic_case_reports
+  silver:
+    enabled: true
+    models: {}
+project:
+  name: Nigeria_Outbreak_Watch
+  version: 0.1.0
+source:
+  tables:
+    raw_clinic_case_reports:
+      type: csv
+      table_name: raw_clinic_case_reports
+      path: C:/Users/Deizo Aftt MAC/Desktop/PortFolioProjects/ETL_CLI/data/mock_projects/epidemiology_watch/clinic_case_reports.csv
+      watch: false
+      watch_mode: replace
+      mode: replace
+    raw_daily_national_cases:
+      type: csv
+      table_name: raw_daily_national_cases
+      path: C:/Users/Deizo Aftt MAC/Desktop/PortFolioProjects/ETL_CLI/data/mock_projects/epidemiology_watch/daily_national_cases.csv
+      watch: false
+      watch_mode: replace
+      mode: replace
+    raw_historical_outbreak_surveillance:
+      type: csv
+      table_name: raw_historical_outbreak_surveillance
+      path: C:/Users/Deizo Aftt MAC/Desktop/PortFolioProjects/ETL_CLI/data/mock_projects/epidemiology_watch/historical_outbreak_surveillance.csv
+      watch: false
+      watch_mode: replace
+      mode: replace
+    raw_live_state_surveillance:
+      type: csv
+      table_name: raw_live_state_surveillance
+      path: C:/Users/Deizo Aftt MAC/Desktop/PortFolioProjects/ETL_CLI/data/mock_projects/epidemiology_watch/live_state_surveillance.csv
+      watch: false
+      watch_mode: replace
+project_root: C:\Users\Deizo Aftt MAC\KiraProjects\Forest_Fire_Detection\Nigeria_Outbreak_Watch\Nigeria_Outbreak_Watch
