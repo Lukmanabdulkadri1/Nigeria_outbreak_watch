@@ -1,0 +1,32 @@
+{
+  "name": "gold_clinic_case_reports_plan",
+  "source_table": "gold_clinic_case_reports",
+  "silver_table_name": "mart_clinic_case_reports",
+  "columns": [
+    "report_id",
+    "reported_at",
+    "reported_at_time_12h",
+    "clinic_code",
+    "lat",
+    "lon",
+    "suspected_cases",
+    "severe_cases",
+    "rdt_positive",
+    "primary_water_source",
+    "State"
+  ],
+  "transformations": [],
+  "source_columns": [
+    "report_id",
+    "reported_at",
+    "reported_at_time_12h",
+    "clinic_code",
+    "lat",
+    "lon",
+    "suspected_cases",
+    "severe_cases",
+    "rdt_positive",
+    "primary_water_source",
+    "State"
+  ]
+}
